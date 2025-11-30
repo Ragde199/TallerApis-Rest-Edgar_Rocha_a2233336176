@@ -194,8 +194,4 @@ const usuarios = [
 ## Autor
 
 **Edgar Rocha**  
-Código: a2233336176
-
-## Licencia
-
-ISC
+Matricula: a2233336176
